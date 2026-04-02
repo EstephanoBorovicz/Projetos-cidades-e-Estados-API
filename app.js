@@ -139,15 +139,15 @@ app.get('/v1.0.1.4.2026/SENAI/help', function (request, response) {
             },
             {
                 'rota3': '/v1.0.1.4.2026/SENAI/capital/estado/sp',
-                'description': 'retorna a capital do estado pelo parâmetro "UF"'
+                'description': 'retorna a capital do estado pelo parâmetro UF'
             },
             {
                 'rota4': '/v1.0.1.4.2026/SENAI/estados/regiao/sudeste',
-                'description': 'retorna os Estados em função do parâmetro "regiao"'
+                'description': 'retorna os Estados em função do parâmetro regiao'
             },
             {
                 'rota5': '/v1.0.1.4.2026/SENAI/cidades/estado/sp',
-                'description': 'retorna a lista de Estados em função do parâmetro "UF"'
+                'description': 'retorna a lista de Estados em função do parâmetro UF'
             },
             {
                 'rota6': '/v1.0.1.4.2026/SENAI/capital/pais/brasil',
