@@ -1,0 +1,10 @@
+API:
+
+HTTP utiliza verbos (métodos) para se comunicar com o servidor app (API). Utilizaremos 4 principais:
+
+Post   -> inserir novos dados.
+Get    -> retornar dados.
+Put    -> alterar dados existentes.
+Delete -> remover dados.
+
+Para trabalhar com o protocolo HTTP de forma mais eficiente, usaremos uma dependência do Node (biblioteca) chamada express.
